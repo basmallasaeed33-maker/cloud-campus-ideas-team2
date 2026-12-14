@@ -8,7 +8,7 @@ Students often do not know where to send IT problems such as Wi-Fi, account acce
 - Users choose a problem type such as Wi-Fi or account access
 - Each request gets a ticket number to track its status
 - IT staff can view, assign, and close requests
-  Proposed idea
+
 
 ## Target Users
 - University students
