@@ -9,7 +9,6 @@ Students often do not know where to send IT problems such as Wi-Fi, account acce
 - Each request gets a ticket number to track its status
 - IT staff can view, assign, and close requests
 
-
 ## Target Users
 - University students
 - Teaching staff
